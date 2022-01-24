@@ -1,4 +1,4 @@
-****Always make sure to commit and save everything!
+****Always make sure to commit and save everything!****
 
 
 To set hotsname: set systemctl host-name fw1-remy
