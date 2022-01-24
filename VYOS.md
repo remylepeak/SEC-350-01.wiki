@@ -14,5 +14,19 @@ To add a port: sudo firewall-cmd --add-port=80/tcp --permanent
 To reload the firewall: sudo firewall-cmd --reload
 
 
-Other commands:
+****Other commands for NAT and DNS:****
 
+set nat source rule 10 description "NAT FROM DMZ to WAN"
+
+set nat source rule 10 outbound-interface eth0
+
+set nat source rule 10 source address 172.16.50.0/29
+
+set nat source rule 10 translation address masquerade
+
+
+****Commands to set gateway/DNS****
+
+set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
+
+set system name-server 10.0.17.2
