@@ -22,4 +22,9 @@ Sudo nano /etc/rsyslog.conf, then make sure to uncomment the 4 # in total
 #$InputTCPServerRun 514
 
 
-The
+The command to check to see if rsyslog is listening
+
+netstat -tupan | grep '514'
+
+
+If you want to tail a message, use logger -t test 'YOURMESSAGEHERE'
