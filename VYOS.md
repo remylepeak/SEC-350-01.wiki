@@ -1,7 +1,7 @@
 ****Always make sure to commit and save everything!****
 
 
-To set hotsname: set systemctl host-name fw1-remy
+To set hotsname: set system host-name fw1-remy
 
 To delete DHCP interface: delete interfaces ethernet 'eth0' address 'dhcp'
 
