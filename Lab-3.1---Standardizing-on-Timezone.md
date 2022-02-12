@@ -1,6 +1,7 @@
 ****Commands to write and forward log server messages on Linux****
 
 logger -t test "message here"
+
 sudo cat /var/log/syslog | grep whattimeisit
 
 Uncomment the ActionFileDefaultTemplate RSYSLOG_TRADTIONALFileFormat to view the timezone
@@ -8,6 +9,9 @@ Uncomment the ActionFileDefaultTemplate RSYSLOG_TRADTIONALFileFormat to view the
 ****Commands to write and forward log server messages on Centos7****
 
 sudo nano /etc/rsyslog.conf
+
 sudo systemctl restart rsyslog
+
 logger -t test whattimeisit2
+
 sudo cat /var/log/messages | grep whattimeisit2
