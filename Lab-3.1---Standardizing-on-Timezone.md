@@ -15,3 +15,13 @@ sudo systemctl restart rsyslog
 logger -t test whattimeisit2
 
 sudo cat /var/log/messages | grep whattimeisit2
+
+****Graylog Commands****
+
+cat /etc/rsyslog.d/sec350.conf
+
+echo $(date)
+
+logger -t datecheck msg: $(date)
+
+sudo cat /var/log/messages | grep datecheck
