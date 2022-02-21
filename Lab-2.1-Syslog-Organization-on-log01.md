@@ -1,3 +1,10 @@
+****How to change password on linux****
+
+sudo passwd
+
+"type new password"
+
+
 ****Firewall Commands for RW01 or Ubuntu Linux****
 
 sudo ufw allow OpenSSH
