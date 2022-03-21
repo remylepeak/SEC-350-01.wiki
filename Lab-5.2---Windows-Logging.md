@@ -39,5 +39,7 @@ Reflection:
 
 
 Other firewall commands:
+
 sudo firewall-cmd --zone=public --add-port=5044/tcp --permanent
+
 sudo firewall-cmd --reload
