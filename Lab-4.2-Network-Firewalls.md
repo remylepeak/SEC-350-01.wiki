@@ -22,6 +22,11 @@ set nat source rule 10 source address 172.16.50.0/29
 
 set nat source rule 10 translation address masquerade
 
+set nat source rule 15 description 'NAT FROM LAN TO WAN'
+
+
+
+
 Commands to set gateway/DNS
 
 set protocols static route 0.0.0.0/0 next-hop 10.0.17.2
